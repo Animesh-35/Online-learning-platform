@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Online Learning Platform</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            background: #eef2f3;
+        }
+
+        header {
+            background: #0056b3;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-size: 28px;
+        }
+
+        nav {
+            background: #003d80;
+            text-align: center;
+            padding: 10px;
+        }
+
+        nav a {
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            font-size: 18px;
+        }
+
+        nav a:hover {
+            background: #00274d;
+        }
+
+        section {
+            padding: 20px;
+            width: 90%;
+            margin: auto;   /* centers the section */
+        }
+
+        /* GRID LAYOUT to fill left + right */
+        .course-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr); 
+            gap: 20px;
+        }
+
+        .course-box {
+            background: white;
+            padding: 15px;
+            border-radius: 5px;
+            height: 100%;
+        }
+
+        .course-box img {
+            width: 100%;
+            border-radius: 5px;
+        }
+
+        .enroll-btn {
+            background: #0056b3;
+            color: white;
+            padding: 8px 15px;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+            margin-top: 10px;
+        }
+
+        .enroll-btn:hover {
+            background: #003d80;
+        }
+
+        /* Testimonial Grid */
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .testimonial {
+            background: white;
+            padding: 15px;
+            border-radius: 5px;
+            height: 100%;
+        }
+
+        /* Form Box */
+        .form-box {
+            background: white;
+            padding: 20px;
+            width: 60%;
+            margin: auto;
+            border-radius: 5px;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 8px;
+            margin: 8px 0;
+        }
+
+        footer {
+            background: #00274d;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    📘 BrightLearn - Online Learning Platform
+</header>
+
+<nav>
+    <a href="#courses">Courses</a>
+    <a href="#enroll">Enroll</a>
+    <a href="#testimonials">Testimonials</a>
+</nav>
+
+<!-- COURSES SECTION -->
+<section id="courses">
+    <h2>Available Courses</h2>
+
+    <div class="course-grid">
+
+        <div class="course-box">
+            <img src="https://via.placeholder.com/600x250?text=Web+Development">
+            <h3>Web Development Basics</h3>
+            <p>Learn HTML, CSS and JavaScript from scratch.</p>
+            <button class="enroll-btn">Enroll Now</button>
+        </div>
+
+        <div class="course-box">
+            <img src="https://via.placeholder.com/600x250?text=Python+Programming">
+            <h3>Python for Beginners</h3>
+            <p>Start coding with Python and create small programs.</p>
+            <button class="enroll-btn">Enroll Now</button>
+        </div>
+
+        <div class="course-box">
+            <img src="https://via.placeholder.com/600x250?text=Graphic+Design">
+            <h3>Graphic Design Essentials</h3>
+            <p>Learn colors, fonts, layout and design basics.</p>
+            <button class="enroll-btn">Enroll Now</button>
+        </div>
+
+    </div>
+</section>
+
+<!-- ENROLL SECTION -->
+<section id="enroll">
+    <h2>Enroll in a Course</h2>
+
+    <div class="form-box">
+        <label>Your Name:</label>
+        <input type="text">
+
+        <label>Email:</label>
+        <input type="email">
+
+        <label>Select Course:</label>
+        <select>
+            <option>Web Development Basics</option>
+            <option>Python for Beginners</option>
+            <option>Graphic Design Essentials</option>
+        </select>
+
+        <button class="enroll-btn">Submit</button>
+    </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials">
+    <h2>What Students Say</h2>
+
+    <div class="testimonial-grid">
+
+        <div class="testimonial">
+            <p>"Amazing platform! The Web Development course helped me build my first website."</p>
+            <strong>- Rohan</strong>
+        </div>
+
+        <div class="testimonial">
+            <p>"Python lessons were so easy to understand. Loved the teaching!"</p>
+            <strong>- Anjali</strong>
+        </div>
+
+        <div class="testimonial">
+            <p>"Great content & very clear explanations. Highly recommended."</p>
+            <strong>- Samir</strong>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    © 2025 BrightLearn Online Learning. All Rights Reserved.
+</footer>
+
+</body>
+</html>
